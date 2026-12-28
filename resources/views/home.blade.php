@@ -61,6 +61,29 @@
     .feat-text span   { font-size:.78rem; color:var(--gray-400); }
     .feat-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:1.5rem; }
 
+    /* ── TIENDA DEPORTES ── */
+    .sports-card {
+        display:grid; grid-template-columns:1fr; overflow:hidden;
+        border-radius:var(--radius-lg); box-shadow:var(--shadow-lg);
+        background:linear-gradient(135deg,var(--navy) 0%,#0F3460 100%);
+    }
+    .sports-media { position:relative; min-height:240px; overflow:hidden; }
+    .sports-media img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform .7s ease; }
+    .sports-card:hover .sports-media img { transform:scale(1.04); }
+    .sports-body { display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:2rem 1.5rem; }
+    .sports-title { font-size:clamp(1.7rem,4vw,2.7rem); font-weight:900; line-height:1.12; color:white; margin-bottom:.9rem; }
+    .sports-title span { color:var(--gold); }
+    .sports-text { font-size:.95rem; line-height:1.7; color:rgba(255,255,255,.75); margin-bottom:1.3rem; }
+    .sports-tags { display:flex; flex-wrap:wrap; gap:.5rem; margin-bottom:1.6rem; }
+    @media (min-width:900px) {
+        .sports-card { grid-template-columns:1fr 1fr; }
+        .sports-media { min-height:440px; }
+        .sports-body { padding:3rem; }
+    }
+    @media (max-width:479px) {
+        .sports-body .btn { width:100%; justify-content:center; padding-left:1rem; padding-right:1rem; }
+    }
+
     /* ── HOW IT WORKS ── */
     .steps-grid { display:grid; grid-template-columns:1fr; gap:1.5rem; }
     .step-card {
@@ -471,6 +494,37 @@
         </div>
     </div>
 </div>
+
+{{-- ══════════════════════════════════════════
+     TIENDA DEPORTES (enlace follow: no añadir rel="nofollow")
+══════════════════════════════════════════ --}}
+<section class="section" style="background:white;">
+    <div class="container">
+        <div class="sports-card reveal">
+            <div class="sports-media">
+                <img src="{{ asset('images/deportes-vaed.webp') }}" width="1000" height="750" loading="lazy"
+                     alt="Pala de pádel, balón de fútbol y balón de baloncesto sobre el césped al atardecer">
+            </div>
+            <div class="sports-body">
+                <span class="section-eyebrow gold">Nuestra tienda de deportes</span>
+                <h2 class="sports-title">Tu equipo, <span>bien equipado</span></h2>
+                <p class="sports-text">
+                    Ropa y material deportivo para clubes, colegios y equipos, personalizados con nombre,
+                    dorsal, escudo y patrocinadores. Desde Toledo, con envío a toda España.
+                </p>
+                <div class="sports-tags">
+                    <span class="badge badge-white">Fútbol</span>
+                    <span class="badge badge-white">Pádel</span>
+                    <span class="badge badge-white">Baloncesto</span>
+                    <span class="badge badge-white">Atletismo</span>
+                </div>
+                <a href="https://deportes.vaed.es/" class="btn btn-primary" target="_blank" rel="noopener">
+                    Ver tienda de deportes →
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
 
 {{-- ══════════════════════════════════════════
      CÓMO FUNCIONA

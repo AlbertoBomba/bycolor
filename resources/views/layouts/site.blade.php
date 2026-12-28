@@ -456,6 +456,7 @@
             <div class="nav-links">
                 <a href="{{ route('home') }}"          class="nav-link {{ request()->routeIs('home')        ? 'active' : '' }}">Inicio</a>
                 <a href="{{ route('productos') }}"     class="nav-link {{ request()->routeIs('productos')   ? 'active' : '' }}">Productos</a>
+                <a href="https://deportes.vaed.es/" class="nav-link" target="_blank" rel="noopener noreferrer">Tienda deportes</a>
                 <a href="{{ route('trabajos.index') }}" class="nav-link {{ request()->routeIs('trabajos.*') ? 'active' : '' }}">Trabajos</a>
                 <a href="{{ route('contacto') }}"       class="nav-link {{ request()->routeIs('contacto')   ? 'active' : '' }}">Contacto</a>
                 <a href="{{ route('contacto') }}" class="nav-cta">Pedir ahora</a>
@@ -467,6 +468,7 @@
         <div class="mobile-nav" id="mobileNav">
             <div class="mobile-nav-inner">
                 <a href="{{ route('home') }}"           class="mobile-nav-link {{ request()->routeIs('home')        ? 'active' : '' }}" onclick="toggleNav()">Inicio</a>
+                <a href="https://deportes.vaed.es/" class="mobile-nav-link" onclick="toggleNav()">Tienda deportes</a>
                 <a href="{{ route('productos') }}"      class="mobile-nav-link {{ request()->routeIs('productos')   ? 'active' : '' }}" onclick="toggleNav()">Productos</a>
                 <a href="{{ route('trabajos.index') }}" class="mobile-nav-link {{ request()->routeIs('trabajos.*') ? 'active' : '' }}" onclick="toggleNav()">Trabajos</a>
                 <a href="{{ route('contacto') }}"       class="mobile-nav-link {{ request()->routeIs('contacto')   ? 'active' : '' }}" onclick="toggleNav()">Contacto</a>
@@ -502,6 +504,7 @@
                     <ul class="footer-links">
                         <li><a href="{{ route('home') }}">Inicio</a></li>
                         <li><a href="{{ route('productos') }}">Productos</a></li>
+                        <li><a href="https://deportes.vaed.es/" target="_blank" rel="noopener noreferrer">Tienda deportes</a></li>
                         <li><a href="{{ route('trabajos.index') }}">Trabajos realizados</a></li>
                         <li><a href="{{ route('contacto') }}">Contacto</a></li>
                     </ul>
